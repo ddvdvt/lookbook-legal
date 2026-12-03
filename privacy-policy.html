@@ -22,7 +22,7 @@
 <body>
 
 <h1>LookBook — Privacy Policy</h1>
-<p class="meta">Last updated: 14 September 2026</p>
+<p class="meta">Last updated: 3 December 2026</p>
 
 <p>LookBook (“the app”) is an EPUB and PDF reader with optional AI features that
 show portraits of the characters in the books you read. This policy explains
@@ -39,6 +39,9 @@ app as a reader without signing in and without a network connection.</p>
 <p>The AI features are the part that needs a server. When they are on, the app
 tells us <em>how far</em> through a book you are, as a percentage — that is how
 it knows which characters you have already met and which would be a spoiler.
+The app also keeps your <strong>reading statistics</strong> (how long and when
+you read, and how far you got in each book) on our servers, so they are not lost
+when you change phones or reinstall the app.
 Section&nbsp;2 lists everything your account holds on our side.</p>
 
 <h2>2. What we collect</h2>
@@ -84,6 +87,12 @@ reinstall, or deleting and re-importing the same file:</p>
   its bytes, which lets us recognise the same file again. The file itself never
   leaves your device.</li>
   <li><strong>How far you got</strong> in each of those books.</li>
+  <li><strong>Reading statistics:</strong> your reading sessions (when they
+  started and ended, active reading time, progress made, pages read) and, for
+  each book you read, when you started and finished it, how far you got and its
+  file type. A book is identified by an internal ID of your library entry, not by
+  its title. No text of the book is included. This is stored for every account,
+  guest or signed in, whether or not the AI features are on.</li>
   <li><strong>Which characters you have met</strong>, in which book, and at what
   point you met them. <strong>This outlives the book:</strong> removing a book
   from your library deletes the file from your device but deliberately keeps the
@@ -106,9 +115,15 @@ delivery network and are linked to the book and character, not to your name.</p>
 receive and store the status of your subscription and its expiry date.</p>
 
 <h3>Diagnostics and analytics</h3>
-<p>We collect product analytics events (screens opened, features used, errors)
-and server logs. Analytics events never contain the text of your books or the
-prompts used for generation.</p>
+<p>We collect product analytics events (screens opened, features used, errors,
+and reading events such as a finished reading session with its duration and
+progress, a finished book, or a reading streak) and server logs. If the app
+crashes or hits an error, a <strong>crash report</strong> is sent through
+Firebase Crashlytics: the error type and message, a technical stack trace, the
+device model and OS version, the app version, and your account’s internal ID.
+Crash reports and analytics are sent only if you allow analytics in the app.
+Analytics events and crash reports never contain the text or titles of your
+books or the prompts used for generation.</p>
 
 <h2>3. Who processes this data</h2>
 <ul>
@@ -121,11 +136,11 @@ prompts used for generation.</p>
   <li><strong>Amazon Web Services</strong> — storage and delivery of generated
   images (Frankfurt region).</li>
   <li><strong>PostHog</strong> — product analytics.</li>
-  <li><strong>Google (Firebase)</strong> — analytics and remote configuration of
-  in-app content.</li>
+  <li><strong>Google (Firebase)</strong> — analytics, crash reporting
+  (Crashlytics) and remote configuration of in-app content.</li>
 </ul>
 <p>Your account data and the generated images are held in the European Union.
-Analytics events go to PostHog and Google, whose processing takes place in the
+Analytics events and crash reports go to PostHog and Google, whose processing takes place in the
 United States. We do not sell your data and do not use it for advertising.</p>
 
 <h2>4. How long it is kept</h2>
@@ -186,7 +201,7 @@ the text, as described in section&nbsp;2.</p>
 <hr>
 
 <h1 lang="ru">LookBook — Политика конфиденциальности</h1>
-<p class="meta" lang="ru">Обновлено: 14 сентября 2026</p>
+<p class="meta" lang="ru">Обновлено: 3 декабря 2026</p>
 
 <div lang="ru">
 
@@ -204,8 +219,11 @@ the text, as described in section&nbsp;2.</p>
 Читалкой можно пользоваться без входа и без интернета.</p>
 <p>Сервер нужен AI-функциям. Когда они включены, приложение сообщает нам,
 <em>насколько далеко</em> вы прочитали книгу — в процентах: именно так оно
-понимает, кого из героев вы уже встретили, а кто был бы спойлером. Что именно
-хранится у вашего аккаунта — в разделе&nbsp;2.</p>
+понимает, кого из героев вы уже встретили, а кто был бы спойлером. Кроме того,
+на наших серверах хранится ваша <strong>статистика чтения</strong> (сколько и
+когда вы читали и насколько далеко продвинулись в каждой книге), чтобы она не
+терялась при смене телефона или переустановке. Что именно хранится у вашего
+аккаунта — в разделе&nbsp;2.</p>
 
 <h2>2. Какие данные собираются</h2>
 
@@ -248,6 +266,12 @@ the text, as described in section&nbsp;2.</p>
   формат файла и отпечаток файла — хэш от выборки его байтов, по которому мы
   узнаём тот же файл. Сам файл устройство не покидает.</li>
   <li><strong>Насколько далеко вы прочитали</strong> каждую из них.</li>
+  <li><strong>Статистика чтения:</strong> ваши сессии чтения (начало и конец,
+  время активного чтения, продвижение, прочитанные страницы) и по каждой
+  прочитанной книге — когда вы её начали и дочитали, насколько далеко прошли и
+  формат файла. Книга обозначается внутренним идентификатором записи в вашей
+  библиотеке, а не названием. Текст книги туда не входит. Это хранится у любого
+  аккаунта, гостевого и с входом, независимо от того, включены ли AI-функции.</li>
   <li><strong>Каких героев вы встретили</strong>, в какой книге и в каком месте.
   <strong>Это переживает книгу:</strong> удаление книги из библиотеки стирает
   файл с устройства, но намеренно сохраняет заработанных героев — импортируете
@@ -271,8 +295,14 @@ the text, as described in section&nbsp;2.</p>
 
 <h3>Диагностика и аналитика</h3>
 <p>Собираются продуктовые события (открытые экраны, использованные функции,
-ошибки) и серверные логи. В аналитику не попадает текст ваших книг и промпты
-генерации.</p>
+ошибки, а также события чтения — завершённая сессия с её длительностью и
+продвижением, дочитанная книга, серия дней чтения) и серверные логи. Если
+приложение падает или сталкивается с ошибкой, через Firebase Crashlytics
+отправляется <strong>отчёт о сбое</strong>: тип и текст ошибки, технический стек
+вызовов, модель устройства и версия системы, версия приложения и внутренний
+идентификатор вашего аккаунта. Отчёты о сбоях и аналитика отправляются, только
+если вы разрешили аналитику в приложении. В аналитику и отчёты о сбоях не
+попадают текст и названия ваших книг и промпты генерации.</p>
 
 <h2>3. Кто обрабатывает данные</h2>
 <ul>
@@ -285,11 +315,11 @@ the text, as described in section&nbsp;2.</p>
   <li><strong>Amazon Web Services</strong> — хранение и раздача изображений
   (регион Франкфурт).</li>
   <li><strong>PostHog</strong> — продуктовая аналитика.</li>
-  <li><strong>Google (Firebase)</strong> — аналитика и удалённая настройка
-  контента в приложении.</li>
+  <li><strong>Google (Firebase)</strong> — аналитика, отчёты о сбоях
+  (Crashlytics) и удалённая настройка контента в приложении.</li>
 </ul>
 <p>Данные аккаунта и сгенерированные изображения хранятся в Европейском союзе.
-События аналитики уходят в PostHog и Google, их обработка происходит в США. Мы
+События аналитики и отчёты о сбоях уходят в PostHog и Google, их обработка происходит в США. Мы
 не продаём ваши данные и не используем их для рекламы.</p>
 
 <h2>4. Сроки хранения</h2>
